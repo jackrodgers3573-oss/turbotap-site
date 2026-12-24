@@ -287,11 +287,10 @@
     .buy-btn { min-width: 80px; font-size: 17px; }
   }
   @media (orientation: landscape) and (max-height: 980px) {
-    /* keep the whole menu (bet chips + race buttons) on screen */
+    /* keep the whole menu and race buttons on screen */
     #menuOverlay .howto { display: none; }
     #menuOverlay .game-title { font-size: 54px; }
     #menuOverlay .swatch { width: 40px; height: 40px; }
-    #menuOverlay .bet-chip { min-height: 40px; }
     #menuOverlay .big-btn { min-height: 56px; font-size: 28px; margin-top: 10px; }
   }
   @media (orientation: landscape) and (max-height: 560px) {
@@ -405,46 +404,11 @@
     #starterGrid .car-spec { font-size: 11.5px; }
     .starter-btn { font-size: 17px; min-height: 56px; }
   }
-  /* ---------- race betting (in-game cash only) ---------- */
-  .bet-widget { margin-top: 12px; padding: 10px 11px 9px; border-radius: 15px; text-align: left;
-    background: linear-gradient(180deg, rgba(40,32,12,.9), rgba(18,15,8,.93));
-    border: 1px solid rgba(255,211,77,.45); }
-  .bet-head { display: flex; justify-content: space-between; align-items: baseline; gap: 8px;
-    font-family: "Arial Narrow", "HelveticaNeue-CondensedBold", -apple-system, sans-serif; }
-  .bet-title { font-weight: 800; font-size: 17px; letter-spacing: .08em; color: #ffe9a8;
-    white-space: nowrap; overflow: hidden; text-overflow: ellipsis; min-width: 0; }
-  .bet-odds { font-weight: 800; font-size: 19px; letter-spacing: .04em; color: #ffd34d;
-    white-space: nowrap; text-align: right; }
-  .bet-odds small { display: block; font-size: 11.5px; font-weight: 700; letter-spacing: .1em; color: #c9b37a; }
-  .bet-chips { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 6px; margin-top: 8px; }
-  .bet-chip { min-height: 44px; min-width: 0; padding: 6px 1px; cursor: pointer; border-radius: 12px;
-    background: rgba(255,255,255,.08); border: 1px solid rgba(255,255,255,.24); color: #fff;
-    font-family: "Arial Narrow", "HelveticaNeue-CondensedBold", -apple-system, sans-serif; font-weight: 700; font-size: 15.5px;
-    letter-spacing: .01em; line-height: 1.05; white-space: nowrap; }
-  .bet-chip:active { transform: scale(.96); }
-  .bet-chip.sel { background: linear-gradient(180deg, #ffd34d, #e0a400); color: #1c1200;
-    border-color: #ffe9a8; box-shadow: 0 6px 18px rgba(224,164,0,.45), inset 0 1px 0 rgba(255,255,255,.6); }
-  .bet-chip:disabled { opacity: .32; cursor: default; }
-  .bet-chip:disabled:active { transform: none; }
-  .bet-summary { margin-top: 8px; font-size: 13px; line-height: 1.45; color: #d7e2f5; }
-  .bet-summary b { color: #7dff8a; }
-  .bet-summary .risk { color: #ffb3ad; font-weight: 700; }
-  .bet-stats { margin-top: 6px; padding-top: 7px; border-top: 1px solid rgba(255,211,77,.22);
-    font-family: "Arial Narrow", "HelveticaNeue-CondensedBold", -apple-system, sans-serif; font-size: 16px; font-weight: 700;
-    letter-spacing: .04em; color: #c9d6ee; }
-  .bet-stats b { color: #ffd34d; }
-  .earn-banner.bet-banner { background: rgba(255,211,77,.13); border-color: rgba(255,211,77,.6); color: #ffe9a8; }
-  .earn-banner.bet-banner small { color: #d8c48d; }
-  .earn-banner.bet-banner.lost { background: rgba(255,81,71,.13); border-color: rgba(255,81,71,.6); color: #ffc4bf; }
-  .earn-banner.bet-banner.lost small { color: #e8a49e; }
   .earn-banner.nitro-banner { background: rgba(56,182,255,.13); border-color: rgba(56,182,255,.6); color: #cfeaff; }
   .earn-banner.nitro-banner small { color: #9fd0ff; }
   @media (orientation: portrait) {
     #menuOverlay .panel { padding-top: 40px; }
     #menuOverlay .swatch { width: 37px; height: 37px; }
-    #menuOverlay .bet-widget { margin-top: 9px; padding: 8px 9px 7px; }
-    #menuOverlay .bet-chip { min-height: 40px; font-size: 15.5px; }
-    #menuOverlay .bet-summary { font-size: 12.5px; margin-top: 6px; }
     #menuOverlay .big-btn { min-height: 51px; margin-top: 8px; font-size: 27px; }
     #menuOverlay .tagline { font-size: 13.5px; }
     #streakLine { font-size: 17px; margin-top: 6px; min-height: 21px; }
@@ -518,7 +482,7 @@
   @media (orientation: portrait) {
     #menuOverlay .panel { padding-top: 26px; }
     #menuOverlay .tagline { font-size: 13px; line-height: 1.35; }
-    #streakLine { font-size: 14.5px; min-height: 19px; margin-top: 5px; white-space: nowrap; }
+    #streakLine { font-size: 14.5px; min-height: 19px; margin-top: 5px; }
     #bossBanner { font-size: 15.5px; padding: 6px 10px; margin-top: 6px; line-height: 1.22; }
     #bossBanner small { font-size: 13px; }
     #menuOverlay .stat-chip { padding: 7px 10px; }
@@ -526,9 +490,6 @@
     #menuOverlay .section-lab { margin: 8px 0 5px; }
     #menuOverlay .swatch { width: 34px; height: 34px; }
     #colorName { margin-top: 5px; font-size: 11.5px; }
-    #menuOverlay .bet-widget { margin-top: 7px; padding: 7px 9px 6px; }
-    #menuOverlay .bet-chip { min-height: 36px; }
-    #menuOverlay .bet-summary { font-size: 12px; line-height: 1.35; margin-top: 5px; }
     #menuOverlay .big-btn { min-height: 48px; font-size: 23px; letter-spacing: .03em; margin-top: 7px; padding: 10px 12px; }
     #menuOverlay .footer-note { margin-top: 6px; font-size: 11px; }
     #bossTracker { font-size: 15px; top: calc(118px + env(safe-area-inset-top, 0px)); }
@@ -612,12 +573,11 @@
       <div class="howto">
         <div><b>1 · LAUNCH</b>Tap the instant the tree turns <span class="g">green</span>. Early = red-light foul.</div>
         <div><b>2 · SHIFT</b>Tap when the needle hits the <span class="g">green zone</span>. Early bogs, late hits the limiter.</div>
-        <div><b>3 · BUILD &amp; BET</b>Win cash (lose = $0), build Stage 1 → Stage 6 methanol, streak wins for bonus, bet on yourself at odds — and once the Stage 5 nitrous kit is in, <b>hold the blue NITRO button</b> (best in 3rd gear+). Every 10 levels a <b>👑 boss</b> races you for a big bounty — perfect launch + perfect shifts required.</div>
+        <div><b>3 · BUILD</b>Win cash (lose = $0), build Stage 1 → Stage 6 methanol, keep a win streak going for a bigger payout — and once the Stage 5 nitrous kit is in, <b>hold the blue NITRO button</b> (best in 3rd gear+). Every 10 levels a <b>👑 boss</b> races you for a big bounty — perfect launch + perfect shifts required.</div>
       </div>
       <div class="section-lab">PAINT — FREE · TAP TO CHANGE</div>
       <div id="swatches"></div>
       <div id="colorName"></div>
-      <div class="bet-widget" data-bet-label="BET ON YOURSELF"></div>
       <button class="big-btn" id="upgradesBtn" type="button">Garage &amp; Cars · $5,000</button>
       <button class="big-btn" id="stageBtn" type="button">Stage &amp; Race</button>
             <div class="native-row" id="nativeRow" style="display:none">
@@ -638,7 +598,6 @@
         <div class="cash-box"><div class="lab">CASH</div><div class="val" id="garageCash">$5,000</div></div>
       </div>
       <button class="ghost-btn" id="newGameBtn" type="button">NEW GAME / RESTART — $5K + RALLY IX OR REV HATCH R</button>
-      <div class="bet-widget" data-bet-label="BET ON YOURSELF" data-bet-stats="1"></div>
       <div class="section-lab">👑 BOSS TROPHIES — A BOSS EVERY 10 LEVELS</div>
       <div id="bossGarage" class="boss-garage"></div>
       <div class="section-lab">YOUR CARS — BUY &amp; SELECT · WIN RACES TO EARN CASH</div>
@@ -667,7 +626,7 @@
       </div>
       <button class="big-btn green" id="garageRaceBtn" type="button">Race &amp; Earn Cash</button>
       <div class="btn-row"><button class="ghost-btn" id="garageBackBtn" type="button">BACK</button></div>
-      <p class="footer-note">Win to earn — a loss or red-light pays $0 and resets your hot streak. Bets are in-game cash only: deducted when the race starts, paid back with profit at the odds if you win, gone if you lose or red-light. Finish each stage to unlock the next — Stage 6 methanol is the final power level. Stage 5 nitrous unlocks the hold-to-spray NITRO button: one bottle per race, refills free, strongest in 3rd gear and up (it just spins the tires in 1st). Paint changes are free. Every 10 rival levels (10, 20, 30…) is a 👑 boss race: a named blacked-out boss car, a big bounty on top of the normal payout, and you must nail a perfect launch plus at least 3 of 4 perfect shifts (and spray NITRO if it's installed) to win — miss the perfect run and the boss surges ahead and crosses first; lose and you stay on the boss level to retry.</p>
+      <p class="footer-note">Win to earn — a loss or red-light pays $0 and resets your hot streak. Each consecutive win raises the streak multiplier, up to 20×. Finish each stage to unlock the next — Stage 6 methanol is the final power level. Stage 5 nitrous unlocks the hold-to-spray NITRO button: one bottle per race, refills free, strongest in 3rd gear and up (it just spins the tires in 1st). Paint changes are free. Every 10 rival levels (10, 20, 30…) is a 👑 boss race: a named blacked-out boss car, a big bounty on top of the normal payout, and you must nail a perfect launch plus at least 3 of 4 perfect shifts (and spray NITRO if it's installed) to win — miss the perfect run and the boss surges ahead and crosses first; lose and you stay on the boss level to retry.</p>
     </div>
   </div>
 
@@ -711,7 +670,6 @@
       </div>
       <div class="earn-banner" id="earnBanner" style="display:none"></div>
       <div class="earn-banner boss-banner" id="bossResultBanner" style="display:none"></div>
-      <div class="earn-banner bet-banner" id="betBanner" style="display:none"></div>
       <div class="earn-banner nitro-banner" id="nitroBanner" style="display:none"></div>
       <div class="unlock-banner" id="unlockBanner" style="display:none"></div>
       <button class="big-btn green" id="againBtn" type="button">Run It Again</button>
@@ -719,7 +677,6 @@
         <button class="ghost-btn" id="copyBtn" type="button">COPY TIMESLIP</button>
         <button class="ghost-btn" id="garageBtn" type="button">UPGRADES</button>
       </div>
-      <div class="bet-widget" data-bet-label="BET NEXT RACE"></div>
     </div>
   </div>
 
@@ -729,10 +686,8 @@
       <div class="slip-result lose">Red Light!</div>
       <p class="tagline">You jumped the green — no payout, and your hot streak resets. Wait for the last amber… then go.</p>
       <div class="earn-banner boss-banner lost" id="bossFoulBanner" style="display:none"></div>
-      <div class="earn-banner bet-banner lost" id="foulBetBanner" style="display:none"></div>
       <button class="big-btn" id="foulBtn" type="button">Stage Again</button>
       <div class="btn-row"><button class="ghost-btn" id="foulGarageBtn" type="button">GARAGE</button></div>
-      <div class="bet-widget" data-bet-label="BET NEXT RACE"></div>
     </div>
   </div>
 </div>
@@ -760,7 +715,7 @@ window.addEventListener("resize", resize); resize();
 var save = { bestET: null, bestTrap: null, runs: 0, wins: 0, level: 1, color: 0, muted: false, cash: 5000, cashScaledV2: false,
              upgrades: {}, streak: 0, bestStreak: 0, wheel: "stock", wheelsOwned: { stock: true },
              car: "rally9", cars: null, carWins: 0, starterCar: null, awaitingStarter: false,
-             betSelection: 0, betWagered: 0, betNet: 0, betBiggestWin: 0, bossesBeaten: [] };
+             bossesBeaten: [] };
 var migratedRefund = 0;
 var hadSave = false;
 try {
@@ -802,11 +757,7 @@ var needsStarterPick = !hadSave || save.awaitingStarter === true;
 if (!hadSave) { save.cash = 5000; save.awaitingStarter = true; }
 else if (!save.awaitingStarter && !save.starterCar) save.starterCar = save.car || "rally9";
 if (["stock","light6","forged6"].indexOf(save.wheel) < 0 || !save.wheelsOwned[save.wheel]) save.wheel = "stock";
-/* betting stats (existing saves default to No Bet / zero stats) */
-["betWagered", "betNet", "betBiggestWin"].forEach(function (bk) {
-  if (typeof save[bk] !== "number" || !isFinite(save[bk])) save[bk] = 0;
-});
-if ([0, 100, 250, 500, 1000, 2500, 5000, 10000].indexOf(save.betSelection) < 0) save.betSelection = 0;
+if (typeof save.cash !== "number" || !isFinite(save.cash)) save.cash = 5000;
 if (!Array.isArray(save.bossesBeaten)) save.bossesBeaten = [];
 save.bossesBeaten = save.bossesBeaten.filter(function (b) {
   return b && typeof b.level === "number" && typeof b.name === "string";
@@ -820,6 +771,7 @@ function persist() {
   }
   try { localStorage.setItem("turboTapDragRacing1", JSON.stringify(save)); } catch (e) {}
 }
+if (hadSave) persist();
 
 var COLORS = [
   { name: "Rally Red",      body: "#c81e24", dark: "#7d0f14", light: "#ff6b5e", unlockWins: 0 },
@@ -1376,7 +1328,12 @@ function upgLvl(id) {
 }
 function streakMult(streakAfterWin) {
   if (streakAfterWin < 1) return 1;
-  return Math.min(2, 1 + 0.25 * (streakAfterWin - 1)); // x2 win = 1.25x ... x5+ = 2.00x cap
+  /* first consecutive win = 1×, each extra win +1×, cap 20× */
+  return Math.min(20, streakAfterWin);
+}
+function streakMultLabel(streakAfterWin) {
+  var m = streakMult(streakAfterWin);
+  return (Math.abs(m - Math.round(m)) < 1e-9 ? String(Math.round(m)) : m.toFixed(2)) + "×";
 }
 function buildStats() {
   var car = activeCar();
@@ -1407,109 +1364,6 @@ function buildStats() {
            perfectHi: 7900 + clutch * 130 + (meth ? 40 : 0) };
 }
 function money(n) { return "$" + Math.round(n).toLocaleString("en-US"); }
-
-/* ================= race betting (in-game cash only) =================
-   Optional bet on yourself before each race. Odds come from the
-   matchup: your estimated total (est. ET + a typical 0.25s reaction)
-   vs the rival's target. Even match pays 1.90x, underdog up to
-   3.00x, heavy favorite down to 1.30x — so betting into hard rivals
-   is the fast-money path. The bet is deducted when the race starts;
-   a win returns the stake plus profit at the odds (on top of the
-   normal race payout, hot streak does not multiply bet profit),
-   a loss or red-light foul loses the stake. Default is No Bet. */
-var BET_CHIPS = [0, 100, 250, 500, 1000, 2500, 5000, 10000];
-function betOdds() {
-  var bs = buildStats();
-  var estTotal = bs.estET + 0.25;
-  var boss = bossInfo(save.level, bs);
-  var rival = boss ? boss.target : rivalET(save.level);
-  var diff = estTotal - rival; // + = you're slower = underdog
-  /* boss races also demand a perfect run, so the book favors the
-     boss: a difficulty tax pushes you into juicy underdog odds */
-  if (boss) diff += 0.45;
-  var odds = Math.max(1.3, Math.min(3.0, 1.9 + diff * 0.8));
-  odds = Math.round(odds * 20) / 20; // nearest 0.05, payout matches display
-  return { odds: odds, estTotal: estTotal, rival: rival, diff: diff, boss: boss,
-           label: boss ? "👑 BOSS · UNDERDOG" :
-                  diff >= 0.35 ? "UNDERDOG" :
-                  diff <= -0.35 ? "FAVORITE" : "EVEN MATCH" };
-}
-function selectedBetAmount() {
-  return save.betSelection > 0 ? save.betSelection : 0;
-}
-function betProfitFor(amount, odds) { return Math.round(amount * (odds - 1)); }
-function signedMoney(n) { return (n < 0 ? "-" : "+") + money(Math.abs(n)); }
-
-function renderBetWidgets() {
-  var widgets = document.querySelectorAll(".bet-widget");
-  if (!widgets.length) return;
-  var bo = betOdds();
-  var amount = selectedBetAmount();
-  var overCash = save.betSelection > 0 && save.betSelection > save.cash;
-  widgets.forEach(function (w) {
-    w.innerHTML = "";
-    var head = document.createElement("div"); head.className = "bet-head";
-    var title = document.createElement("div"); title.className = "bet-title";
-    title.textContent = "💰 " + (w.getAttribute("data-bet-label") || "BET ON YOURSELF");
-    var oddsEl = document.createElement("div"); oddsEl.className = "bet-odds";
-    oddsEl.innerHTML = bo.odds.toFixed(2) + "× ODDS<small>" + bo.label + "</small>";
-    head.appendChild(title); head.appendChild(oddsEl);
-    w.appendChild(head);
-    var chips = document.createElement("div"); chips.className = "bet-chips";
-    BET_CHIPS.forEach(function (v) {
-      var b = document.createElement("button");
-      b.type = "button";
-      b.className = "bet-chip" + (save.betSelection === v ? " sel" : "");
-      b.textContent = v === 0 ? "NO BET" : money(v);
-      var unaffordable = v > 0 && v > save.cash;
-      b.disabled = unaffordable && save.betSelection !== v;
-      b.setAttribute("aria-pressed", save.betSelection === v ? "true" : "false");
-      b.setAttribute("aria-label", v === 0 ? "No bet" :
-        "Bet " + money(v) + " at " + bo.odds.toFixed(2) + " times odds");
-      b.addEventListener("pointerdown", function (e) { e.stopPropagation(); });
-      b.addEventListener("click", function (e) {
-        e.stopPropagation(); initAudio();
-        if (v > 0 && v > save.cash) return;
-        save.betSelection = v; persist(); refreshMenu();
-        beep(v === 0 ? 520 : 880, 0.09, "sine", 0.09);
-        if (v > 0) beep(1318, 0.12, "sine", 0.08, 0.06);
-      });
-      chips.appendChild(b);
-    });
-    w.appendChild(chips);
-    var sum = document.createElement("div"); sum.className = "bet-summary";
-    if (overCash) {
-      sum.innerHTML = "<span class=\"risk\">Selected bet " + money(save.betSelection) +
-        " is more than your " + money(save.cash) + " cash</span> — pick a smaller " +
-        "bet or No Bet. It won't be placed.";
-    } else if (amount > 0) {
-      var profit2 = betProfitFor(amount, bo.odds);
-      sum.innerHTML = "BET <b>" + money(amount) + "</b> @ " + bo.odds.toFixed(2) +
-        "× → win <b>+" + money(profit2) + " profit</b> (" + money(amount + profit2) +
-        " back) · <span class=\"risk\">lose or red-light " + signedMoney(-amount) +
-        "</span><br>Est. " + fmt(bo.estTotal) + "s vs " + (bo.boss ? "boss" : "rival") + " " + fmt(bo.rival) +
-        "s · deducted when the race starts · in-game cash only" +
-        (bo.boss ? "<br>👑 <b>Boss race:</b> " + bossRequirementText() +
-          " to win the bet + " + money(bo.boss.bounty) + " bounty." : "");
-    } else {
-      sum.innerHTML = "No bet — race payout only. Est. " + fmt(bo.estTotal) +
-        "s vs " + (bo.boss ? "boss" : "rival") + " " + fmt(bo.rival) +
-        "s · harder rival = better odds, up to 3.00×. In-game cash only." +
-        (bo.boss ? "<br>👑 <b>Boss race:</b> " + bossRequirementText() +
-          " to win + " + money(bo.boss.bounty) + " bounty. Odds favor the boss — betting pays big." : "");
-    }
-    w.appendChild(sum);
-    if (w.getAttribute("data-bet-stats")) {
-      var stats = document.createElement("div"); stats.className = "bet-stats";
-      stats.innerHTML = save.betWagered > 0
-        ? "BETTING: wagered <b>" + money(save.betWagered) + "</b> · net <b>" +
-          signedMoney(save.betNet) + "</b> · biggest bet win <b>+" +
-          money(save.betBiggestWin) + "</b> profit"
-        : "BETTING: no bets yet — pick a chip above before your next race";
-      w.appendChild(stats);
-    }
-  });
-}
 
 /* ---------- mod avatar icons (drawn, no external images) ---------- */
 function drawPartIcon(cv, type) {
@@ -1788,7 +1642,7 @@ var RIVAL_COLORS = ["#2b3a55", "#3d2b55", "#14524a", "#5c3a14", "#55222e", "#243
    perfect window) plus at least 3 of 4 perfect shifts, and a real
    NITRO spray if nitrous is installed. Miss the perfect run and the
    boss visibly surges ahead and crosses first (see the surge ghost
-   in update()): $0, bet lost, streak reset, and you stay on the
+   in update()): $0, streak reset, and you stay on the
    boss level to retry. Win and you advance with the
    bounty (hot streak multiplies only the normal payout, never the
    bounty) and a trophy in the garage. Existing saves are never moved
@@ -2064,7 +1918,6 @@ function initAudio() {
 }
 function beep(freq, dur, type, vol, when) {
   if (!AC || save.muted) return;
-  if (typeof ttAdPaused !== "undefined" && ttAdPaused) return;
   var t = AC.currentTime + (when || 0);
   var o = AC.createOscillator(), g = AC.createGain();
   o.type = type || "sine"; o.frequency.value = freq;
@@ -2074,7 +1927,6 @@ function beep(freq, dur, type, vol, when) {
 }
 function noiseBurst(dur, filterFreq, vol, type) {
   if (!AC || save.muted || !noiseBuf) return;
-  if (typeof ttAdPaused !== "undefined" && ttAdPaused) return;
   var src = AC.createBufferSource(); src.buffer = noiseBuf; src.loop = true;
   var f = AC.createBiquadFilter(); f.type = type || "bandpass"; f.frequency.value = filterFreq; f.Q.value = 0.8;
   var g = AC.createGain(); var t = AC.currentTime;
@@ -2160,7 +2012,6 @@ function newRace() {
     rivalTotal: boss ? boss.target : rivalET(save.level), rivalDist: 0, rivalDone: false, launchT: 0,
     wheelRot: 0, rivalWheelRot: 0, pitch: 0, resultShown: false, unlockMsg: "", won: false,
     earned: 0, earnParts: [],
-    bet: 0, betOdds: 0, betProfit: 0, betNet: 0, betSettled: false,
     nitroInstalled: owned("nitrous5"), nitro: 1, nitroSpraying: false, nitroUsed: 0,
     nitroFloaterShown: false, nitroSpinShown: false, nitroEmptyShown: false
   };
@@ -2224,31 +2075,29 @@ function refreshMenu() {
   });
   $("colorName").textContent = car.name + " · " + COLORS[save.color].name + " (free paint) · " + wheelDef().name + " wheels · " + whp(bs.hp) + " whp · " + bs.weight + " kg" + (bs.meth ? " · STAGE 6 METHANOL" : "") + (owned("nitrous5") ? " · 💨 NITRO armed" : "");
   var sl = $("streakLine");
-  if (save.streak >= 2) {
-    sl.textContent = "🔥 HOT STREAK x" + save.streak + " · next win pays " + streakMult(save.streak + 1).toFixed(2) + "× · best x" + save.bestStreak;
+  if (save.streak >= 1) {
+    sl.textContent = "🔥 STREAK x" + save.streak + " · " + streakMultLabel(save.streak) +
+      " payout" + (save.streak < 20 ? " · next win " + streakMultLabel(save.streak + 1) : " · max 20×") +
+      " · best x" + save.bestStreak;
     sl.className = save.streak >= 3 ? "hot" : "";
-  } else if (save.bestStreak >= 2) {
-    sl.textContent = "🔥 Hot streak wins pay up to 2.00× · best x" + save.bestStreak;
+  } else if (save.bestStreak >= 1) {
+    sl.textContent = "🔥 Win streak multiplier climbs to 20× · best x" + save.bestStreak;
     sl.className = "";
   } else {
-    sl.textContent = "🔥 Hot streak wins pay up to 2.00×";
+    sl.textContent = "🔥 Win streak multiplier climbs to 20×";
     sl.className = "";
   }
-  renderBetWidgets();
-  var armedBet = (save.betSelection > 0 && save.betSelection > save.cash)
-    ? 0 : selectedBetAmount();
-  var betSuffix = armedBet > 0 ? " · 💰 Bet " + money(armedBet) : "";
   if (menuBoss) {
     var bossBtn = "👑 Boss Race · " + money(menuBoss.bounty) + " Bounty";
-    $("stageBtn").textContent = bossBtn + betSuffix;
-    $("againBtn").textContent = "👑 Retry Boss · " + money(menuBoss.bounty) + " Bounty" + betSuffix;
-    $("foulBtn").textContent = bossBtn + betSuffix;
-    $("garageRaceBtn").textContent = bossBtn + betSuffix;
+    $("stageBtn").textContent = bossBtn;
+    $("againBtn").textContent = "👑 Retry Boss · " + money(menuBoss.bounty) + " Bounty";
+    $("foulBtn").textContent = bossBtn;
+    $("garageRaceBtn").textContent = bossBtn;
   } else {
-    $("stageBtn").textContent = "Stage & Race" + betSuffix;
-    $("againBtn").textContent = "Run It Again" + betSuffix;
-    $("foulBtn").textContent = "Stage Again" + betSuffix;
-    $("garageRaceBtn").textContent = "Race & Earn Cash" + betSuffix;
+    $("stageBtn").textContent = "Stage & Race";
+    $("againBtn").textContent = "Run It Again";
+    $("foulBtn").textContent = "Stage Again";
+    $("garageRaceBtn").textContent = "Race & Earn Cash";
   }
 }
 
@@ -2383,7 +2232,7 @@ function renderGarage(toast) {
   $("buildStage").textContent = car.name.toUpperCase() + " · " + bs.stage + " · " + whp(bs.hp) + " WHP · " +
     (gBoss ? "👑 BOSS LV" + gBoss.level + " TARGET " + fmt(gBoss.target) + "s · BOUNTY " + money(gBoss.bounty)
            : "NEXT RIVAL " + fmt(rivalET(save.level)) + "s · 👑 BOSS LV" + nextBossLevel(save.level)) +
-    (save.streak >= 2 ? " · 🔥 STREAK x" + save.streak : "");
+    (save.streak >= 1 ? " · 🔥 STREAK x" + save.streak + " · " + streakMultLabel(save.streak) : "");
   if (toast !== undefined) $("garageToast").textContent = toast;
 
   /* stage progress segments */
@@ -2562,7 +2411,7 @@ function chooseStarter(id) {
   var car = carDef(id);
   save.cash = 5000;
   save.runs = 0; save.wins = 0; save.streak = 0; save.bestStreak = 0; save.bestTrap = null;
-  save.betSelection = 0; save.betWagered = 0; save.betNet = 0; save.betBiggestWin = 0; save.bossesBeaten = [];
+  save.bossesBeaten = [];
   migratedRefund = 0;
   save.cars = {};
   save.cars[id] = { owned: true, upgrades: {}, color: 0, wheel: "stock",
@@ -2579,7 +2428,7 @@ function chooseStarter(id) {
 function startNewGame() {
   save.cash = 5000;
   save.runs = 0; save.wins = 0; save.streak = 0; save.bestStreak = 0; save.bestTrap = null;
-  save.betSelection = 0; save.betWagered = 0; save.betNet = 0; save.betBiggestWin = 0; save.bossesBeaten = [];
+  save.bossesBeaten = [];
   migratedRefund = 0;
   save.cars = {}; save.car = "rally9"; save.starterCar = null;
   save.awaitingStarter = true; needsStarterPick = true;
@@ -2609,23 +2458,9 @@ function floater(text, cls) {
 }
 
 function startStaging() {
-  if (typeof ttAdPaused !== "undefined" && ttAdPaused) return;
   if (needsStarterPick) return;
   initAudio();
-  /* place the selected bet: stake deducted now, settled at the finish.
-     A fixed bet that no longer fits the cash balance is dropped. */
-  if (save.betSelection > 0 && save.betSelection > save.cash) save.betSelection = 0;
-  var bo = betOdds();
-  var betAmount = selectedBetAmount();
   race = newRace();
-  if (betAmount > 0) {
-    race.bet = betAmount;
-    race.betOdds = bo.odds;
-    race.betProfit = betProfitFor(betAmount, bo.odds);
-    save.cash -= betAmount;
-    save.betWagered += betAmount;
-    persist();
-  }
   state = "staging";
   particles = []; floaters = []; shake = 0;
   showOverlay(null);
@@ -2637,19 +2472,16 @@ function startStaging() {
         purgeNitro();
         if (!stagedRace.boss) floater("💨 NITRO PURGED — ARMED!", "nitro");
       }
-    }, race.bet > 0 ? 1150 : 450);
+    }, 450);
   }
-  $("gapLabel").textContent = race.bet > 0
-    ? "BET " + money(race.bet) + " @ " + race.betOdds.toFixed(2) + "× · WIN +" + money(race.betProfit)
-    : race.boss ? "👑 BOSS · " + money(race.boss.bounty) + " BOUNTY" : "1/4 MILE";
+  $("gapLabel").textContent = race.boss ? "👑 BOSS · " + money(race.boss.bounty) + " BOUNTY" : "1/4 MILE";
   if (race.boss) {
     /* boss intro: name, bounty and the perfect-run warning before green */
     $("bossIntroKicker").textContent = "👑 BOSS RACE · LEVEL " + race.boss.level;
     $("bossIntroName").textContent = race.boss.name;
     $("bossIntroSub").textContent = "Blacked-out " + race.boss.carName + " · bounty " +
       money(race.boss.bounty) + " · beat " + fmt(race.boss.target) + "s with a " +
-      bossRequirementText() +
-      (race.bet > 0 ? " · your bet " + money(race.bet) + " @ " + race.betOdds.toFixed(2) + "×" : "");
+      bossRequirementText();
     var intro = $("bossIntro");
     intro.className = "hidden";
     void intro.offsetWidth;
@@ -2663,10 +2495,6 @@ function startStaging() {
   } else {
     $("bossIntro").className = "hidden";
   }
-  if (race.bet > 0) {
-    if (!race.boss) floater("💰 BET " + money(race.bet) + " @ " + race.betOdds.toFixed(2) + "×", "warn");
-    beep(988, 0.12, "triangle", 0.11); beep(1318, 0.16, "triangle", 0.1, 0.08);
-  }
   refreshMenu();
   updateBossTracker();
 }
@@ -2675,12 +2503,6 @@ function doFoul() {
   state = "foul"; race.foul = true;
   releaseNitro();
   save.streak = 0;
-  /* red-light foul loses the bet, same as a loss */
-  if (race.bet > 0 && !race.betSettled) {
-    race.betSettled = true;
-    race.betNet = -race.bet;
-    save.betNet -= race.bet;
-  }
   persist(); refreshMenu();
   $("bossIntro").className = "hidden";
   updateBossTracker();
@@ -2691,17 +2513,8 @@ function doFoul() {
       "you stay on Level " + race.boss.level + " — retry with a " + bossRequirementText() + "</small>";
     bossFb.style.display = "block";
   } else bossFb.style.display = "none";
-  var fb = $("foulBetBanner");
-  if (race.bet > 0) {
-    fb.innerHTML = "💸 BET LOST " + signedMoney(race.betNet) + " · " + money(race.bet) +
-      " @ " + race.betOdds.toFixed(2) + "×" +
-      "<small>Total net " + signedMoney(race.betNet) + " · race payout $0 · balance " +
-      money(save.cash) + "</small>";
-    fb.style.display = "block";
-  } else fb.style.display = "none";
   beep(196, 0.4, "square", 0.12); beep(147, 0.5, "square", 0.1, 0.12);
-  floater(race.boss ? "RED LIGHT — BOSS HOLDS!" :
-          race.bet > 0 ? "RED LIGHT! " + signedMoney(race.betNet) : "RED LIGHT!", "bad");
+  floater(race.boss ? "RED LIGHT — BOSS HOLDS!" : "RED LIGHT!", "bad");
   setTimeout(function () { if (state === "foul") showOverlay("foulOverlay"); }, 650);
 }
 
@@ -2885,22 +2698,21 @@ function finishRace() {
   /* ---- cash: WIN ONLY. A loss pays $0, bonuses included. ---- */
   var parts = [], earned = 0;
   if (race.won) {
-    /* payout scales with car class, deliberately slow grind (~25% above
-       the earlier 1/3 rate): a typical early starter-car win pays ~$475,
-       mid cars over a thousand, supercar class a few thousand at higher
-       rival levels — all before the hot-streak multiplier. Next
-       stage/car takes many wins. */
+    /* payout scales with car class: a typical early starter-car win
+       pays about $1,425 (3× the previous ~$475), mid cars several
+       thousand, supercar class more at higher rival levels — all
+       before the hot-streak multiplier. */
     var pm = activeCar().payMult;
     var beatenLevel = save.level - 1;
-    var base = Math.round((295 + (beatenLevel - 1) * 31) * pm);
+    var base = Math.round((885 + (beatenLevel - 1) * 93) * pm);
     earned += base; parts.push("Win " + money(base));
-    if (race.perfects > 0) { var pp = Math.round(race.perfects * 50 * pm); earned += pp; parts.push(race.perfects + " perfect shifts " + money(pp)); }
-    var rtBonus = Math.round(Math.max(0, 0.42 - race.reaction) * 295 * pm);
+    if (race.perfects > 0) { var pp = Math.round(race.perfects * 150 * pm); earned += pp; parts.push(race.perfects + " perfect shifts " + money(pp)); }
+    var rtBonus = Math.round(Math.max(0, 0.42 - race.reaction) * 885 * pm);
     if (rtBonus >= 10) { earned += rtBonus; parts.push("Reaction " + money(rtBonus)); }
-    if (newBest && save.runs > 1) { var nb = Math.round(145 * pm); earned += nb; parts.push("New best ET " + money(nb)); }
+    if (newBest && save.runs > 1) { var nb = Math.round(435 * pm); earned += nb; parts.push("New best ET " + money(nb)); }
     if (race.multiplier > 1) {
       var boosted = Math.round(earned * race.multiplier);
-      parts.push("🔥 streak x" + save.streak + " bonus +" + money(boosted - earned) + " (" + race.multiplier.toFixed(2) + "×)");
+      parts.push("🔥 streak x" + save.streak + " bonus +" + money(boosted - earned) + " (" + streakMultLabel(save.streak) + ")");
       earned = boosted;
     }
   }
@@ -2911,33 +2723,16 @@ function finishRace() {
     save.bossesBeaten.push({ level: race.boss.level, name: race.boss.name,
                              car: save.car, bounty: race.boss.bounty });
   }
-  /* ---- bet settlement: win returns stake + profit at the odds, on
-     top of the race payout (streak does not multiply bet profit);
-     a loss keeps the stake that was deducted at the start ---- */
-  var betReturn = 0;
-  if (race.bet > 0 && !race.betSettled) {
-    race.betSettled = true;
-    if (race.won) {
-      race.betNet = race.betProfit;
-      betReturn = race.bet + race.betProfit;
-      save.betNet += race.betProfit;
-      if (race.betProfit > save.betBiggestWin) save.betBiggestWin = race.betProfit;
-    } else {
-      race.betNet = -race.bet;
-      save.betNet -= race.bet;
-    }
-  }
-  save.cash += earned + race.bossBounty + betReturn;
+  save.cash += earned + race.bossBounty;
   persist();
   if (window.__ttOnRaceFinished) window.__ttOnRaceFinished(race);
   $("gapLabel").textContent = "FINISHED · " + fmt(race.et) + "s";
   sndWin(race.won);
   floater(race.boss && race.won ? "👑 BOSS DEFEATED! +" + money(race.bossBounty)
-          : race.boss ? "👑 BOSS HOLDS!" + (race.bet > 0 ? " " + signedMoney(race.betNet) : " — $0")
-          : race.won ? (race.bet > 0 ? "YOU WIN! 💰 +" + money(race.betProfit)
-                    : save.streak >= 3 ? "🔥 HOT STREAK x" + save.streak + "!"
-                    : save.streak === 2 ? "🔥 STREAK x2!" : "YOU WIN!")
-                   : race.bet > 0 ? "RIVAL WINS " + signedMoney(race.betNet) : "RIVAL WINS — $0",
+          : race.boss ? "👑 BOSS HOLDS! — $0"
+          : race.won ? (save.streak >= 3 ? "🔥 HOT STREAK x" + save.streak + " · " + streakMultLabel(save.streak) + "!"
+                    : save.streak === 2 ? "🔥 STREAK x2 · 2×!" : "YOU WIN!")
+                   : "RIVAL WINS — $0",
           race.won ? "" : "bad");
   if (race.won) spawnConfetti();
   if (race.boss && race.won) {
@@ -2945,9 +2740,6 @@ function finishRace() {
     [392, 523, 659, 784, 1046, 1318].forEach(function (f, i) {
       beep(f, 0.32, "triangle", 0.14, 0.15 + i * 0.13);
     });
-  }
-  if (race.won && race.bet > 0) {
-    [1046, 1318, 1568].forEach(function (f, i) { beep(f, 0.2, "triangle", 0.12, 0.35 + i * 0.1); });
   }
   setTimeout(showResults, 1100);
 }
@@ -2993,12 +2785,12 @@ function showResults() {
   var eb = $("earnBanner");
   if (race.won) {
     eb.className = "earn-banner";
-    eb.innerHTML = "+" + money(race.earned) + (race.bet > 0 ? " race earnings" : " earned · balance " + money(save.cash)) +
-      (race.streakAfter >= 2 ? " · 🔥 streak x" + race.streakAfter + " (" + race.multiplier.toFixed(2) + "×)" : "") +
+    eb.innerHTML = "+" + money(race.earned) + " earned · balance " + money(save.cash) +
+      (race.streakAfter >= 1 ? " · 🔥 streak x" + race.streakAfter + " (" + streakMultLabel(race.streakAfter) + ")" : "") +
       "<small>" + race.earnParts.join(" · ") + "</small>";
   } else {
     eb.className = "earn-banner no-pay";
-    eb.innerHTML = (race.bet > 0 ? "NO RACE PAYOUT — win to earn" : "NO PAYOUT — win to earn · balance " + money(save.cash)) +
+    eb.innerHTML = "NO PAYOUT — win to earn · balance " + money(save.cash) +
       "<small>" + (race.boss
         ? "Boss loss pays $0 · hot streak reset · you stay on Level " + race.boss.level + " to retry"
         : "Perfect-shift &amp; reaction bonuses only pay on a win · hot streak reset") + "</small>";
@@ -3024,22 +2816,6 @@ function showResults() {
       "<br>Retry Level " + race.boss.level + ": " + bossRequirementText() + "</small>";
     bossBb.style.display = "block";
   } else bossBb.style.display = "none";
-  var bb = $("betBanner");
-  if (race.bet > 0) {
-    var totalNet = race.earned + race.bossBounty + race.betNet;
-    bb.className = "earn-banner bet-banner" + (race.won ? "" : " lost");
-    bb.innerHTML = race.won
-      ? "💰 BET WON +" + money(race.betProfit) + " profit · " + money(race.bet) +
-        " @ " + race.betOdds.toFixed(2) + "× → " + money(race.bet + race.betProfit) + " back" +
-        "<small>Total net " + signedMoney(totalNet) + " (race " + money(race.earned) +
-        (race.bossBounty > 0 ? " + 👑 bounty " + money(race.bossBounty) : "") +
-        " + bet " + money(race.betProfit) + ") · balance " + money(save.cash) + "</small>"
-      : "💸 BET LOST " + signedMoney(race.betNet) + " · " + money(race.bet) +
-        " @ " + race.betOdds.toFixed(2) + "×" +
-        "<small>Total net " + signedMoney(totalNet) + " · race payout $0 · balance " +
-        money(save.cash) + "</small>";
-    bb.style.display = "block";
-  } else bb.style.display = "none";
   var nb2 = $("nitroBanner");
   if (race.nitroInstalled) {
     nb2.innerHTML = race.nitroUsed > 0.05
@@ -4909,7 +4685,7 @@ function update(dt) {
      continuous, no teleporting or rubber-band jumps. Answering an
      at-risk run with perfect shifts / a NITRO spray unwinds the offset
      smoothly, so a perfect run still crosses first. Rules, target,
-     bounty, betting and payouts are unchanged; only the boss car's
+     bounty and payouts are unchanged; only the boss car's
      on-screen position reflects the outcome. */
   if (race.boss) {
     var runState = bossRunState();
@@ -4985,12 +4761,7 @@ function frame(tms) {
   requestAnimationFrame(frame);
   var dt = Math.min(0.05, (tms - lastT) / 1000);
   lastT = tms;
-  /* Ad pause: freeze the game clock (now) and skip update/draw so
-     staging timers, race physics and menu animation all hold still
-     behind a full-screen ad. ttTimeOffset absorbs the paused span
-     on resume so `now` continues where it left off. */
-  if (typeof ttAdPaused !== "undefined" && ttAdPaused) return;
-  now = tms / 1000 - (typeof ttTimeOffset !== "undefined" ? ttTimeOffset : 0);
+  now = tms / 1000;
   update(dt);
   ctx.save();
   if (shake > 0 && !reducedMotion) {
@@ -5010,7 +4781,6 @@ requestAnimationFrame(frame);
 
 /* ---------- input ---------- */
 function tapAction() {
-  if (typeof ttAdPaused !== "undefined" && ttAdPaused) return;
   initAudio();
   if (state === "staging") {
     if (now < race.greenAt) {
@@ -5080,9 +4850,7 @@ bindBtn("copyBtn", function () {
     (race.won ? "WIN" : "ran") + " " + fmt(race.et) + "s @ " +
     Math.round(race.trap) + " mph · reaction " + fmt(race.reaction, 3) + "s · " +
     race.perfects + "/4 perfect shifts" +
-    (race.streakAfter >= 2 ? " · 🔥 hot streak x" + race.streakAfter : "") +
-    (race.bet > 0 ? " · 💰 bet " + money(race.bet) + " @ " + race.betOdds.toFixed(2) +
-      "× " + signedMoney(race.betNet) : "") +
+    (race.streakAfter >= 1 ? " · 🔥 hot streak x" + race.streakAfter + " · " + streakMultLabel(race.streakAfter) : "") +
     (race.nitroUsed > 0.05 ? " · 💨 NITRO " + race.nitroUsed.toFixed(1) + "s" : "") +
     (race.boss && race.won ? " · 👑 BOSS DEFEATED Lv" + race.boss.level + " " + race.boss.name +
       " +" + money(race.bossBounty) + " bounty"
@@ -5122,8 +4890,7 @@ var TT_AD_IDS = TT_TEST_ADS ? {
   rewarded: "ca-app-pub-6101999314092810/5595429140",
   interstitial: "ca-app-pub-6101999314092810/3767342154"
 };
-/* TODO(Jack): replace with the real hosted privacy policy URL once the
-   domain is live. Must match App Store Connect + AdMob app-ads.txt domain. */
+/* Hosted privacy policy. Must match App Store Connect + AdMob app-ads.txt domain. */
 var TT_PRIVACY_URL = "https://turbotapdragracing.com/privacy/";
 var TT_LEADERBOARDS = {
   fastestEt: "com.jackrodgers.turbotap.fastestet",
@@ -5146,57 +4913,8 @@ function ttToast(msg) {
   clearTimeout(ttToast._t);
   ttToast._t = setTimeout(function () { el.classList.remove("show"); }, 2600);
 }
-/* ---- ad pause ----
-   Full-screen ads must freeze the game: frame() checks ttAdPaused and
-   holds the game clock; audio is suspended here. Pause is taken
-   synchronously BEFORE calling show (plugin Showed events arrive after
-   presentation) and released on Dismissed/FailedToShow or promise
-   settle, whichever comes first. NOTE plugin semantics (verified in
-   @capacitor-community/admob 8.5.1 iOS source): showInterstitial()
-   resolves as soon as the ad is PRESENTED, not dismissed — resuming
-   or running the next action on that promise starts gameplay behind
-   the ad. showRewardVideoAd() resolves on dismiss/fail. A watchdog
-   force-resumes if a dismiss event is ever lost, so the game can
-   never stick paused. */
-var ttAdPaused = false, ttTimeOffset = 0, ttPauseStartedAt = 0;
-var ttAudioSuspendedByAd = false, ttPauseWatchdog = null;
-function ttPauseForAd(onForceResume) {
-  if (ttAdPaused) return false;
-  ttAdPaused = true;
-  ttPauseStartedAt = performance.now();
-  try { sndNitroStop(); } catch (e) {}
-  if (typeof AC !== "undefined" && AC && AC.state === "running") {
-    ttAudioSuspendedByAd = true;
-    try { AC.suspend(); } catch (e) {}
-  }
-  clearTimeout(ttPauseWatchdog);
-  ttPauseWatchdog = setTimeout(function () {
-    ttResumeFromAd();
-    if (onForceResume) onForceResume();
-  }, 180000); /* ads run <=~60s; 3min means a lost dismiss event */
-  return true;
-}
-function ttResumeFromAd() {
-  if (!ttAdPaused) return; /* idempotent: out-of-order callbacks safe */
-  ttAdPaused = false;
-  ttTimeOffset += (performance.now() - ttPauseStartedAt) / 1000;
-  clearTimeout(ttPauseWatchdog); ttPauseWatchdog = null;
-  if (ttAudioSuspendedByAd) {
-    ttAudioSuspendedByAd = false;
-    if (typeof AC !== "undefined" && AC && AC.state === "suspended") {
-      try { AC.resume(); } catch (e) {}
-    }
-  }
-}
-function ttAdListener(eventEnum, key, fallback, fn) {
-  var name = (eventEnum && eventEnum[key]) || fallback;
-  try { return ttNative.AdMob.addListener(name, fn); } catch (e) { return null; }
-}
-function ttRemoveListener(handle) {
-  if (handle && handle.remove) { try { handle.remove(); } catch (e) {} }
-}
 function ttRewardAmount() {
-  /* ~one early win ($475) at payMult 1, scaling with car class, cap $5,000.
+  /* $500 at payMult 1, scaling with car class, cap $5,000.
      At 8/day max this tops up progress without replacing racing. */
   var pm = 1;
   try { pm = activeCar().payMult || 1; } catch (e) {}
@@ -5249,24 +4967,19 @@ function ttWatchRewarded() {
   if (ttRewardedState().count >= TT_REWARDED_DAILY_CAP) { ttToast("Bonus ads done for today"); return; }
   if (!ttAdsReady || ttRewardInFlight) { ttToast("Ad not ready yet — try again in a moment"); ttPreloadRewarded(); return; }
   ttRewardInFlight = true; ttRefreshRewardedButtons();
-  var granted = false, cleaned = false;
+  var granted = false;
   function grantOnce() { if (!granted) { granted = true; ttGrantReward(); } }
-  var handles = [];
-  handles.push(ttAdListener(ttNative.RewardAdPluginEvents, "Rewarded",
-    "onRewardedVideoAdReward", function () { grantOnce(); }));
-  handles.push(ttAdListener(ttNative.RewardAdPluginEvents, "Dismissed",
-    "onRewardedVideoAdDismissed", function () { ttResumeFromAd(); }));
-  handles.push(ttAdListener(ttNative.RewardAdPluginEvents, "FailedToShow",
-    "onRewardedVideoAdFailedToShow", function () { ttResumeFromAd(); }));
+  var evName = (ttNative.RewardAdPluginEvents && ttNative.RewardAdPluginEvents.Rewarded) || "onRewarded";
+  var handle = null;
+  try {
+    handle = ttNative.AdMob.addListener(evName, function () { grantOnce(); });
+  } catch (e) {}
   function cleanup() {
-    if (cleaned) return; cleaned = true;
-    ttResumeFromAd(); /* promise settle = dismissed/failed; no-op if event beat it */
     ttRewardInFlight = false; ttRewardedLoaded = false;
-    handles.forEach(ttRemoveListener);
+    if (handle && handle.remove) handle.remove();
     ttRefreshRewardedButtons(); ttPreloadRewarded();
   }
   function show() {
-    ttPauseForAd(cleanup);
     ttNative.AdMob.showRewardVideoAd()
       .then(function (item) { if (item) grantOnce(); cleanup(); })
       .catch(function () {
@@ -5292,31 +5005,14 @@ function ttInterstitialEligible() {
 }
 function ttMaybeInterstitial(done) {
   if (!ttInterstitialEligible()) { done(); return; }
-  /* Interstitials only ever fire on results/foul exits (click intercept
-     below); never disrupt staging or a race in progress. */
-  if (state === "staging" || state === "racing") { done(); return; }
   ttInterstitialLoaded = false;
   ttLastInterstitialAt = Date.now(); ttRacesSinceInterstitial = 0;
-  var finished = false, handles = [];
-  function finish() {
-    if (finished) return; finished = true;
-    handles.forEach(ttRemoveListener);
-    ttResumeFromAd();
-    ttPreloadInterstitial();
-    done();
-  }
-  handles.push(ttAdListener(ttNative.InterstitialAdPluginEvents, "Dismissed",
-    "interstitialAdDismissed", finish));
-  handles.push(ttAdListener(ttNative.InterstitialAdPluginEvents, "FailedToShow",
-    "interstitialAdFailedToShow", finish));
-  ttPauseForAd(finish);
-  /* showInterstitial() resolves on PRESENT, not dismiss (see ad-pause
-     note above) — do not finish() on resolve or the next race starts
-     behind the ad. Rejection means it never showed: finish then. */
-  ttNative.AdMob.showInterstitial().catch(finish);
+  ttNative.AdMob.showInterstitial()
+    .then(function () { ttPreloadInterstitial(); done(); })
+    .catch(function () { ttPreloadInterstitial(); done(); });
 }
 /* Intercept results-screen exits so the interstitial lands on the
-   results -> next transition, never mid-race / betting / boss. */
+   results -> next transition, never mid-race / boss. */
 document.addEventListener("click", function (e) {
   var id = e.target && e.target.id;
   var actions = { againBtn: startStaging, garageBtn: openGarage,
@@ -5442,15 +5138,10 @@ function ttInitNative() {
   var po = document.getElementById("privacyOptionsBtn");
   if (po) po.addEventListener("click", function (e) {
     e.stopPropagation();
-    if (ttIsNative && ttNative.AdMob && ttNative.AdMob.showPrivacyOptionsForm) {
-      ttPauseForAd();
-      ttNative.AdMob.showPrivacyOptionsForm()
-        .then(function () { ttResumeFromAd(); })
-        .catch(function () {
-          ttResumeFromAd();
-          ttToast("Privacy options unavailable in your region");
-        });
-    }
+    if (ttIsNative && ttNative.AdMob && ttNative.AdMob.showPrivacyOptionsForm)
+      ttNative.AdMob.showPrivacyOptionsForm().catch(function () {
+        ttToast("Privacy options unavailable in your region");
+      });
     else ttToast("Privacy options are in the app version");
   });
   var pp = document.getElementById("privacyPolicyBtn");
